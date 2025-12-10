@@ -1,0 +1,99 @@
+body{
+    background: linear-gradient(to right, #be0ae2, #9802c5, rgb(28, 3, 252), rgb(3, 190, 247), rgb(0, 204, 255));
+    color: black;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 25px;
+}
+
+.localizacao iframe{
+    width: 340px;
+    height: 340px;
+    text-align: center;
+    padding: 1.25rem;
+}
+
+.energia img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+.equipamentos img{
+    width: 340px;
+    height: 340px;
+    padding: 1.25rem;
+}
+
+.estrutura img{
+    width: 340px;
+    height: 340px;
+    padding: 1.25rem;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(894deg, #be0ae2, #9802c5, rgb(4, 28, 236), rgb(3, 190, 247), rgb(0, 204, 255));
+    padding: 20px 0;
+
+}
+
+a{
+    position: relative;
+    text-decoration: none;
+    color: rgb(204, 106, 204);
+}
+
+.p img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+a:hover{
+    transition: ease;   
+    transition-duration: 2s;
+    background-color: transparent;
+    border-radius: 16px;
+   color: rgb(103, 95, 216);
+   
+}
+
+.ino img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+.displayimg img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+.leds video{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+
+.placa img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+.tink img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}
+
+.seg img{
+    width: 340px;
+    height:340px;
+    padding: 1.25rem;
+}

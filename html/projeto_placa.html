@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav>
+            
+            <a href="../index.html">introdução</a>
+            <a href="./contado.html">contato</a>
+            <a href="./energia_fotovoltaica.html">energia fotovoltaica</a>
+            <a href="./equipamentos.html">equipamentos</a>
+            <a href="./estrutura.html">estrutura</a>
+            <a href="./para_uqe_serve.html">para que serve?</a>
+            <a href="./java.html">Calcule sua placa</a>
+            <a href="./arduino.html">Arduino</a>
+            <a href="./projeto_placa.html">Projeto arduino</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Projeto Arduino: Tecnologia e Criatividade em Ação</h1><br>
+
+        <h2>Projeto display de 7 segmentos!!</h2><br><br>
+
+        <p>Neste projeto, desenvolvi um sistema de controle para um display de 7 segmentos utilizando um microcontrolador, com o objetivo de realizar a exibição sequencial dos dígitos de 0 a 9. Cada segmento do display foi conectado a um pino digital, considerando a necessidade de resistores para limitação de corrente, garantindo o funcionamento seguro dos LEDs internos. A lógica de acionamento foi estruturada por meio de uma tabela de mapeamento dos segmentos, na qual defini as combinações binárias correspondentes a cada numeral. No código, implementei uma rotina de varredura que atualiza os sinais enviados aos pinos, permitindo a transição ordenada entre todos os dígitos. O sistema opera de forma contínua, demonstrando na prática conceitos de eletrônica digital, como acionamento de cargas, codificação de caracteres numéricos e controle direto de dispositivos de exibição. O projeto também evidencia a importância da organização lógica e da precisão no envio dos sinais, mostrando como displays de 7 segmentos são amplamente utilizados em contadores, temporizadores e interfaces simples de dispositivos eletrônicos.</p>
+     
+       <div class="displayimg">
+        <img src="../img/IMG_3086.jpg" alt="">
+        <video src="../videos/video_massa.mp4" controls style="height: 340px; width: 340px;"></video>
+        <video src="../videos/WhatsApp Video 2025-12-10 at 13.58.33 (video-converter.com).mp4" controls style="height: 340px; width: 340px;"></video>
+       </div>
+
+       
+
+       <h3>Iluminando Ideias: Controle de LEDs com Arduino</h3><br>
+
+       <h4>Projetos leds!!</h4><br><br>
+
+       <p>O projeto consiste em uma sequência de LEDs controlados por um Arduino, onde cada LED acende um de cada vez, criando um efeito visual de movimento ou “onda de luz”. Essa configuração permite observar de forma prática como a programação e o controle eletrônico podem interagir para produzir efeitos visuais dinâmicos.
+
+        Cada LED permanece aceso por um curto período antes de apagar e dar lugar ao próximo da sequência, proporcionando uma sensação de continuidade e ritmo. Esse processo demonstra conceitos importantes de eletrônica e programação, como o controle de saídas digitais, o sequenciamento de sinais elétricos e a temporização de eventos.
+        
+        Além do efeito visual interessante, o projeto é versátil e pode ser expandido de várias formas. É possível alterar a ordem de acendimento dos LEDs, variar a velocidade da sequência, criar padrões de ida e volta ou até mesmo integrar sensores e botões, tornando o sistema interativo.
+        
+        Em resumo, este projeto combina hardware e software de maneira simples, mas eficaz, mostrando como o Arduino pode ser utilizado para controlar dispositivos eletrônicos de forma precisa e criativa, resultando em um efeito visual chamativo e educativo.</p>
+       
+
+            <div class="leds">
+                <video src="../videos/WhatsApp Video 2025-12-10 at 14.03.32 (1) (video-converter.com).mp4"controls style></video>
+            </div>
+
+
+            <h3>Projeto placa.</h3>
+
+            <h4>Análise de Eficiência em Painéis Solares</h4>
+
+            <p>O projeto soloar nasceu da ideia de entender, na prática, como a energia do sol pode realmente ser transformada em eletricidade. Para isso, construímos nossa própria placa solar, usando células fotovoltaicas e uma estrutura simples, porém eficiente, que permitiu uma boa captação da luz. Depois da montagem, começamos a testar o painel em diferentes momentos do dia, observando como fatores como sombra, temperatura e posição influenciavam na geração de energia. Cada resultado foi registrado com cuidado, o que tornou a experiência ainda mais rica e cheia de descobertas.
+
+                Com esses dados em mãos, conseguimos calcular a eficiência do painel e comparar o que aprendemos na prática com o que é ensinado na teoria. Foi interessante perceber como pequenos ajustes, como mudar o ângulo do painel ou deixar a superfície mais fria, já faziam diferença no rendimento. A experiência mostrou, de um jeito simples e real, o quanto a energia solar é uma alternativa limpa, acessível e cheia de potencial. Além disso, o projeto proporcionou um aprendizado valioso e abriu espaço para novas ideias e melhorias para o futuro.</p>
+
+                <div class="placa">
+                    <img src="../img/pla.jpg" alt="">
+                </div>
+
+
+                <h3>Tinkercad</h3>
+
+                <h4>Projeto no Tinkercad leds</h4>
+
+                <p>Código</p><br>
+                <p>// C++ codeb<br>
+                    //
+                    int analog = 0;<br>
+                    
+                    void setup()<br>
+                    {<br>
+                      pinMode(A0, INPUT);<br>
+                      Serial.begin(9600);<br>
+                      pinMode(8, OUTPUT);<br>
+                      pinMode(10, OUTPUT);<br>
+                      pinMode(12, OUTPUT);<br>
+                    }<br>
+                    
+                    void loop()<br>
+                    {
+                      analog = analogRead(A0);<br>
+                      Serial.println(analog);
+                      if (analog >= 300 && analog < 600) {<br>
+                        digitalWrite(8, HIGH);<br>
+                        digitalWrite(10, LOW);<br>
+                        digitalWrite(12, LOW);<br>
+                      } else {<br>
+                        digitalWrite(8, LOW);<br>
+                      }<br>
+                      if (analog >= 600 && analog < 900) {<br>
+                        digitalWrite(8, LOW);<br>
+                        digitalWrite(10, HIGH);<br>
+                        digitalWrite(12, LOW);<br>
+                      } else {<br>
+                        digitalWrite(10, LOW);<br>
+                      }<br>
+                      if (analog >= 900 && analog < 1023) {<br>
+                        digitalWrite(8, LOW);<br>
+                        digitalWrite(10, LOW);<br>
+                        digitalWrite(12, HIGH);<br>
+                      } else {<br>
+                        digitalWrite(12, LOW);<br>
+                      }<br>
+                      delay(10); // Delay a little bit to improve simulation performance<br>
+                    }</p>
+
+                    <div class="tink">
+                        <img src="../img/tink.jpg" alt="">
+                    </div>
+
+                    <h3>Projeto 7 segmentos Tinkercad</h3>
+
+                    <p>Código</p><br>
+                    <p>// C++ code<br>
+                        //<br>
+                        int analog = 0;<br>
+                        
+                        void setup()<br>
+                        {<br>
+                          pinMode(A1, INPUT);<br>
+                          Serial.begin(9600);<br>
+                          pinMode(2, OUTPUT);<br>
+                          pinMode(3, OUTPUT);<br>
+                          pinMode(4, OUTPUT);<br>
+                          pinMode(5, OUTPUT);<br>
+                          pinMode(6, OUTPUT);<br>
+                          pinMode(7, OUTPUT);<br>
+                          pinMode(8, OUTPUT);<br>
+                        }<br>
+                        
+                        void loop()<br>
+                        {<br>
+                          analog = analogRead(A1);<br>
+                          Serial.println(analog);<br>
+                          if (analog <= 99) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, HIGH);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, HIGH);<br>
+                            digitalWrite(6, HIGH);<br>
+                            digitalWrite(7, HIGH);<br>
+                            digitalWrite(8, LOW);<br>
+                          }
+                          if (analog >= 100 && analog <= 200) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, LOW);<br><br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, LOW);<br>
+                            digitalWrite(6, LOW);<br>
+                            digitalWrite(7, LOW);<br>
+                            digitalWrite(8, LOW);<br>
+                          }<br>
+                          if (analog >= 200 && analog <=) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, HIGH);<br><br>
+                            digitalWrite(4, LOW);<br>
+                            digitalWrite(5, HIGH);<br>
+                            digitalWrite(6, HIGH);<br>
+                            digitalWrite(7, LOW);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          if (analog >= 300 && analog 400) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, HIGH);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, HIGH);<br>
+                            digitalWrite(6, LOW);<br>
+                            digitalWrite(7, LOW);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          if (analog >= 400 && analog < 500) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, LOW);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, LOW);<br>
+                            digitalWrite(6, LOW);<br>
+                            digitalWrite(7, HIGH);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          if (analog >= 500 && analog < 600) {<br>
+                            digitalWrite(2, LOW);<br>
+                            digitalWrite(3, HIGH);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, HIGH);<br>
+                            digitalWrite(6, LOW);<br>
+                            digitalWrite(7, HIGH);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          if (analog >= 600 && analog < 700) {<br>
+                            digitalWrite(2, LOW);<br>
+                            digitalWrite(3, LOW);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, HIGH);<br>
+                            digitalWrite(6, HIGH);<br>
+                            digitalWrite(7, HIGH);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          if (analog >= 700 && analog < 800) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, HIGH);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, LOW);<br>
+                            digitalWrite(6, LOW);<br>
+                            digitalWrite(7, LOW);<br>
+                            digitalWrite(8, LOW);<br>
+                          }<br>
+                          if (analog >= 800 && analog < 900) {<br>
+                            digitalWrite(2, HIGH);<br><br>
+                            digitalWrite(3, HIGH);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, HIGH);<br>
+                            digitalWrite(6, HIGH);<br>
+                            digitalWrite(7, HIGH);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          if (analog >= 900 && analog < 1023) {<br>
+                            digitalWrite(2, HIGH);<br>
+                            digitalWrite(3, HIGH);<br>
+                            digitalWrite(4, HIGH);<br>
+                            digitalWrite(5, LOW);<br>
+                            digitalWrite(6, LOW);<br>
+                            digitalWrite(7, HIGH);<br>
+                            digitalWrite(8, HIGH);<br>
+                          }<br>
+                          delay(10); // Delay a little bit to i<br>mprove simulation performance
+                        }</p>
+
+
+                        <div class="seg">
+                            <img src="../img/7.jpg" alt="">
+                        </div>
+    </main> 
+    
+    <footer>
+        By Daniel &copy; &trade;
+    </footer>
+    
+</body>
+</html>
